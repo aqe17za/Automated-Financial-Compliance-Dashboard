@@ -44,10 +44,10 @@ This project automates financial reconciliation and compliance monitoring by com
 
 ## 📊 Dashboard Previews
 ### 🔹 Executive Summary
-[Executive Summary](https://github.com/RithikaAnalyst/Automated-Financial-Compliance-Dashboard/blob/main/visual/Executive%20summary%20(2).png)
+[Executive Summary](https://github.com/aqe17za/Automated-Financial-Compliance-Dashboard/blob/main/visual/Executive%20summary%20(2).png)
 
 ### 🔹 Invoice Audit & Risk Insights
-[Invoice Audit & Risk Insights](https://github.com/RithikaAnalyst/Automated-Financial-Compliance-Dashboard/blob/main/visual/Invoice%20Audit%20%26%20Risk%20Insights.png)
+[Invoice Audit & Risk Insights](https://github.com/aqe17za/Automated-Financial-Compliance-Dashboard/blob/main/visual/Invoice%20Audit%20%26%20Risk%20Insights.png)
 [PowerBI Link](https://app.powerbi.com/groups/me/reports/cb75f0e1-1d92-49db-a706-6978ea4a1779/3c26626306ff10010ea8?experience=power-bi)
 
 ## How to Run
@@ -66,8 +66,3 @@ MySQL tables → reconciled_results, exceptions, compliance_issues
 
 6. Open the Power BI file (Financial_Audit.pbix) to see dashboards.
 
-##  Contact
-👤 Rithika
-📧 Email: rithikaramalingam37@gmail.com
-🔗 [LinkedIn](https://www.linkedin.com/in/rithika-ramalingam-r-02714b244/)
-💻 [GitHub]
